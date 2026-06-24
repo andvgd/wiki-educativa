@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wiki Educativa | Contacto</title>
+
+  <!-- Hoja de estilos CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="header">
+    <div class="logo">
+      <img src="img/logo-wiki.png" alt="Logo de Wiki Educativa" class="logo-img">
+    </div>
+
+    <nav class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="temas.html">Temas</a>
+      <a href="galeria.html">Galería</a>
+      <a href="recursos.html">Recursos</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+
+    <div class="buscador">
+      <input type="text" placeholder="Buscar...">
+      <button>🔍</button>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main>
+
+    <!-- BANNER CONTACTO -->
+    <section class="banner-contacto">
+      <div class="banner-contacto-texto">
+        <h1>Contáctanos</h1>
+        <p>
+          ¿Tienes dudas, comentarios o sugerencias sobre la wiki? En esta sección puedes
+          enviar un mensaje para mejorar los contenidos, proponer nuevos temas o solicitar
+          apoyo con algún recurso educativo.
+        </p>
+      </div>
+
+      <div class="banner-contacto-img">
+        <img src="img/banner-contacto.jpg" alt="Ilustración de contacto y comunicación digital">
+      </div>
+    </section>
+
+    <!-- INFORMACIÓN Y FORMULARIO -->
+    <section class="contacto-contenedor">
+
+      <!-- INFORMACIÓN DE CONTACTO -->
+      <div class="contacto-info">
+        <h2>Información de contacto</h2>
+        <p>
+          Esta wiki fue creada como parte del Proyecto Integrador de Programación en Ambiente Web,
+          con el objetivo de apoyar el aprendizaje de estudiantes de Diseño y Comunicación Gráfica.
+        </p>
+
+        <div class="info-card">
+          <h3>Correo electrónico</h3>
+          <p>wikieducativa@ejemplo.com</p>
+        </div>
+
+        <div class="info-card">
+          <h3>Horario de atención</h3>
+          <p>Lunes a viernes de 9:00 a.m. a 5:00 p.m.</p>
+        </div>
+
+        <div class="info-card">
+          <h3>Tipo de consultas</h3>
+          <p>Dudas sobre temas, recursos multimedia, materiales de apoyo y navegación del sitio.</p>
+        </div>
+      </div>
+
+      <!-- FORMULARIO -->
+      <div class="formulario-contacto">
+        <h2>Envía un mensaje</h2>
+
+        <form action="#" method="post">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre">
+
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" name="correo" placeholder="Escribe tu correo">
+
+          <label for="asunto">Asunto</label>
+          <select id="asunto" name="asunto">
+            <option value="">Selecciona una opción</option>
+            <option value="duda">Duda sobre un tema</option>
+            <option value="recurso">Sugerencia de recurso</option>
+            <option value="error">Reporte de error</option>
+            <option value="otro">Otro</option>
+          </select>
+
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="6" placeholder="Escribe tu mensaje"></textarea>
+
+          <button type="submit" class="btn-formulario">Enviar mensaje</button>
+        </form>
+      </div>
+
+    </section>
+
+    <!-- PREGUNTAS RÁPIDAS -->
+    <section class="contacto-extra">
+      <h2>Antes de escribirnos</h2>
+      <p class="intro-seccion">
+        También puedes revisar estas opciones rápidas para encontrar información dentro de la wiki.
+      </p>
+
+      <div class="contacto-links">
+        <article class="contacto-link-card">
+          <img src="img/icono-preguntas.png" alt="Icono de preguntas frecuentes">
+          <h3>Preguntas frecuentes</h3>
+          <p>Consulta dudas comunes sobre el uso de la wiki y sus contenidos.</p>
+          <a href="recursos.html#preguntas">Ver preguntas</a>
+        </article>
+
+        <article class="contacto-link-card">
+          <img src="img/icono-herramientas.png" alt="Icono de herramientas">
+          <h3>Herramientas</h3>
+          <p>Encuentra plataformas útiles para diseño, color, tipografía e imagen.</p>
+          <a href="recursos.html#herramientas">Ver herramientas</a>
+        </article>
+
+        <article class="contacto-link-card">
+          <img src="img/icono-bibliografia.png" alt="Icono de bibliografía">
+          <h3>Bibliografía</h3>
+          <p>Revisa fuentes de consulta para ampliar los temas de diseño gráfico.</p>
+          <a href="recursos.html#bibliografia">Ver bibliografía</a>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <div>
+      <h3>Wiki Educativa</h3>
+      <p>Proyecto Integrador de Programación en Ambiente Web.</p>
+    </div>
+
+    <div>
+      <p>
+        <a href="index.html">Inicio</a> |
+        <a href="temas.html">Temas</a> |
+        <a href="galeria.html">Galería</a> |
+        <a href="recursos.html">Recursos</a> |
+        <a href="contacto.html">Contacto</a>
+      </p>
+      <p>© 2026 Wiki Educativa</p>
+    </div>
+  </footer>
+
+</body>
+</html>

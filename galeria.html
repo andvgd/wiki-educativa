@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wiki Educativa | Galería</title>
+
+  <!-- Hoja de estilos CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Tipografías definidas en la Etapa 3 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="header">
+    <div class="logo">
+      <img src="img/logo-wiki.png" alt="Logo de Wiki Educativa" class="logo-img">
+    </div>
+
+   <nav class="menu">
+  <a href="index.html">Inicio</a>
+  <a href="temas.html">Temas</a>
+  <a href="galeria.html">Galería</a>
+  <a href="recursos.html">Recursos</a>
+  <a href="contacto.html">Contacto</a>
+</nav>
+
+    <div class="buscador">
+      <input type="text" placeholder="Buscar recurso...">
+      <button>🔍</button>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main>
+
+    <!-- BANNER GALERÍA -->
+    <section class="banner-galeria">
+      <div class="banner-galeria-texto">
+        <h1>Galería multimedia</h1>
+        <p>
+          Explora imágenes, videos e infografías que complementan los temas de la wiki.
+          Estos recursos ayudan a comprender mejor los conceptos de diseño gráfico de una
+          forma más visual, dinámica y sencilla.
+        </p>
+      </div>
+
+      <div class="banner-galeria-img">
+        <img src="img/banner-galeria.jpg" alt="Ilustración de galería multimedia educativa">
+      </div>
+    </section>
+
+    <!-- FILTROS VISUALES -->
+    <section class="filtros-galeria">
+      <h2>Recursos visuales</h2>
+      <p class="intro-seccion">
+        Selecciona el tipo de material que quieres consultar dentro de la galería.
+      </p>
+
+      <div class="botones-filtro">
+        <a href="#imagenes">Imágenes</a>
+        <a href="#infografias">Infografías</a>
+        <a href="#videos">Videos</a>
+      </div>
+    </section>
+
+    <!-- GALERÍA DE IMÁGENES -->
+    <section class="galeria-bloque" id="imagenes">
+      <h2>Imágenes educativas</h2>
+
+      <div class="grid-galeria">
+
+        <article class="galeria-card">
+          <img src="img/galeria-diseno.png" alt="Imagen sobre diseño gráfico">
+          <div class="galeria-info">
+            <h3>Diseño gráfico</h3>
+            <p>Representación visual de los elementos básicos del diseño.</p>
+          </div>
+        </article>
+
+        <article class="galeria-card">
+          <img src="img/galeria-tipografia.jpg" alt="Imagen sobre tipografía">
+          <div class="galeria-info">
+            <h3>Tipografía</h3>
+            <p>Ejemplo visual sobre jerarquía, letras y lectura.</p>
+          </div>
+        </article>
+
+        <article class="galeria-card">
+          <img src="img/galeria-color.png" alt="Imagen sobre teoría del color">
+          <div class="galeria-info">
+            <h3>Teoría del color</h3>
+            <p>Aplicación de colores, contraste y armonías cromáticas.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- INFOGRAFÍAS -->
+    <section class="galeria-bloque fondo-claro" id="infografias">
+      <h2>Infografías</h2>
+
+      <div class="grid-galeria">
+
+        <article class="galeria-card">
+          <img src="img/infografia-tema.png" alt="Infografía sobre diseño gráfico">
+          <div class="galeria-info">
+            <h3>Elementos del diseño</h3>
+            <p>Infografía con conceptos clave para comprender la comunicación visual.</p>
+          </div>
+        </article>
+
+        <article class="galeria-card">
+          <img src="img/infografia-color.png" alt="Infografía sobre color">
+          <div class="galeria-info">
+            <h3>Color y emociones</h3>
+            <p>Recurso visual sobre la relación entre color y percepción.</p>
+          </div>
+        </article>
+
+        <article class="galeria-card">
+          <img src="img/infografia-tipografia.jpg" alt="Infografía sobre tipografía">
+          <div class="galeria-info">
+            <h3>Jerarquía tipográfica</h3>
+            <p>Ejemplo de organización visual mediante tamaños y pesos de letra.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- VIDEOS -->
+    <section class="galeria-bloque" id="videos">
+      <h2>Videos recomendados</h2>
+
+      <div class="grid-videos">
+
+        <article class="video-card">
+          <div class="video-miniatura">
+            <img src="img/miniatura-videos.jpg" alt="Video introductorio sobre diseño gráfico">
+            <span>▶</span>
+          </div>
+          <h3>Introducción al diseño gráfico</h3>
+          <p>Video breve para conocer los conceptos principales de la disciplina.</p>
+        </article>
+
+        <article class="video-card">
+          <div class="video-miniatura">
+            <img src="img/miniatura-color.jpg" alt="Video sobre teoría del color">
+            <span>▶</span>
+          </div>
+          <h3>Teoría del color</h3>
+          <p>Explicación visual sobre armonías, contraste y psicología del color.</p>
+        </article>
+
+        <article class="video-card">
+          <div class="video-miniatura">
+            <img src="img/miniatura-tipografia.png" alt="Video sobre tipografía">
+            <span>▶</span>
+          </div>
+          <h3>Tipografía básica</h3>
+          <p>Recurso para entender la importancia de la letra dentro del diseño.</p>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+   <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <div>
+      <h3>Wiki Educativa</h3>
+      <p>Proyecto Integrador de Programación en Ambiente Web.</p>
+    </div>
+
+    <div>
+      <p>
+        <a href="index.html">Inicio</a> |
+        <a href="temas.html">Temas</a> |
+        <a href="galeria.html">Galería</a> |
+        <a href="recursos.html">Recursos</a> |
+       <a href="contacto.html">Contacto</a>
+      </p>
+      <p>© 2026 Wiki Educativa</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wiki Educativa | Temas</title>
+
+  <!-- Hoja de estilos CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Tipografías definidas en la Etapa 3 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="header">
+    <div class="logo">
+      <img src="img/logo-wiki.png" alt="Logo de Wiki Educativa" class="logo-img">
+    </div>
+
+   <nav class="menu">
+  <a href="index.html">Inicio</a>
+  <a href="temas.html">Temas</a>
+  <a href="galeria.html">Galería</a>
+  <a href="recursos.html">Recursos</a>
+  <a href="contacto.html">Contacto</a>
+</nav>
+
+    <div class="buscador">
+      <input type="text" placeholder="Buscar tema...">
+      <button>🔍</button>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main>
+
+    <!-- BANNER DE TEMAS -->
+    <section class="banner-temas">
+      <div class="banner-temas-texto">
+        <h1>Explora los temas de la wiki</h1>
+        <p>
+          Encuentra contenidos organizados por categorías para aprender de forma clara,
+          visual y ordenada. Cada tema incluye información básica, ejemplos y recursos
+          de apoyo para estudiantes.
+        </p>
+      </div>
+
+      <div class="banner-temas-img">
+        <img src="img/banner-temas.png" alt="Ilustración de temas educativos">
+      </div>
+    </section>
+
+    <!-- CATEGORÍAS PRINCIPALES -->
+    <section class="categorias">
+      <h2>Categorías principales</h2>
+      <p class="intro-seccion">
+        Selecciona una categoría para consultar los temas disponibles dentro de la wiki.
+      </p>
+
+      <div class="grid-categorias">
+
+        <article class="categoria-card">
+          <img src="img/icono-diseno.png" alt="Icono de diseño gráfico">
+          <h3>Diseño gráfico</h3>
+          <p>
+            Conceptos básicos sobre comunicación visual, composición, imagen,
+            retícula, identidad visual y recursos gráficos.
+          </p>
+          <a href="#diseno" class="btn-card">Ver temas</a>
+        </article>
+
+        <article class="categoria-card">
+          <img src="img/icono-tipografia.png" alt="Icono de tipografía">
+          <h3>Tipografía</h3>
+          <p>
+            Aprende sobre familias tipográficas, jerarquía visual, legibilidad,
+            interlineado, tracking y uso correcto de textos.
+          </p>
+          <a href="#tipografia" class="btn-card">Ver temas</a>
+        </article>
+
+        <article class="categoria-card">
+          <img src="img/icono-color.png" alt="Icono de color">
+          <h3>Color</h3>
+          <p>
+            Explora la teoría del color, armonías cromáticas, contraste,
+            psicología del color y aplicación en diseños digitales.
+          </p>
+          <a href="#color" class="btn-card">Ver temas</a>
+        </article>
+
+        <article class="categoria-card">
+          <img src="img/icono-herramientas.png" alt="Icono de herramientas digitales">
+          <h3>Herramientas digitales</h3>
+          <p>
+            Conoce programas y recursos útiles para crear piezas gráficas,
+            editar imágenes y desarrollar proyectos visuales.
+          </p>
+          <a href="#herramientas" class="btn-card">Ver temas</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- LISTA DE TEMAS -->
+    <section class="lista-temas">
+
+      <div class="bloque-tema" id="diseno">
+        <h2>Diseño gráfico</h2>
+
+        <div class="temas-listado">
+          <article class="tema-item">
+            <h3>Elementos básicos del diseño</h3>
+            <p>
+              Línea, forma, textura, espacio, color e imagen como recursos principales
+              para construir mensajes visuales.
+            </p>
+            <a href="#">Leer contenido</a>
+          </article>
+
+          <article class="tema-item">
+            <h3>Composición visual</h3>
+            <p>
+              Organización de elementos dentro de una pieza para lograr equilibrio,
+              jerarquía y claridad en el mensaje.
+            </p>
+            <a href="#">Leer contenido</a>
+          </article>
+
+          <article class="tema-item">
+            <h3>Identidad visual</h3>
+            <p>
+              Uso de logotipo, paleta de color, tipografía e imagen para representar
+              la personalidad de una marca.
+            </p>
+            <a href="#">Leer contenido</a>
+          </article>
+        </div>
+      </div>
+
+      <div class="bloque-tema" id="tipografia">
+        <h2>Tipografía</h2>
+
+        <div class="temas-listado">
+          <article class="tema-item">
+            <h3>Familias tipográficas</h3>
+            <p>
+              Clasificación de las letras según su forma, estilo y uso dentro del diseño.
+            </p>
+            <a href="#">Leer contenido</a>
+          </article>
+
+          <article class="tema-item">
+            <h3>Jerarquía tipográfica</h3>
+            <p>
+              Uso de tamaños, pesos y estilos para ordenar la información visualmente.
+            </p>
+            <a href="#">Leer contenido</a>
+          </article>
+
+          <article class="tema-item">
+            <h3>Legibilidad y lectura</h3>
+            <p>
+              Factores que ayudan a que un texto sea claro, cómodo y fácil de leer.
+            </p>
+            <a href="#">Leer contenido</a>
+          </article>
+        </div>
+      </div>
+
+      <div class="bloque-tema" id="color">
+        <h2>Color</h2>
+
+        <div class="temas-listado">
+          <article class="tema-item">
+            <h3>Teoría del color</h3>
+            <p>
+              Conceptos básicos sobre círculo cromático, colores primarios,
+              secundarios y terciarios.
+            </p>
+            <a href="#">Leer contenido</a>
+          </article>
+
+          <article class="tema-item">
+            <h3>Armonías cromáticas</h3>
+            <p>
+              Combinaciones de color que ayudan a crear equilibrio, contraste
+              y coherencia visual.
+            </p>
+            <a href="#">Leer contenido</a>
+          </article>
+
+          <article class="tema-item">
+            <h3>Psicología del color</h3>
+            <p>
+              Relación entre los colores, las emociones y la percepción del usuario.
+            </p>
+            <a href="#">Leer contenido</a>
+          </article>
+        </div>
+      </div>
+
+      <div class="bloque-tema" id="herramientas">
+        <h2>Herramientas digitales</h2>
+
+        <div class="temas-listado">
+          <article class="tema-item">
+            <h3>Adobe Illustrator</h3>
+            <p>
+              Herramienta utilizada para crear vectores, logotipos, íconos
+              e ilustraciones digitales.
+            </p>
+            <a href="#">Leer contenido</a>
+          </article>
+
+          <article class="tema-item">
+            <h3>Adobe Photoshop</h3>
+            <p>
+              Programa utilizado para edición de imágenes, fotomontajes
+              y retoque digital.
+            </p>
+            <a href="#">Leer contenido</a>
+          </article>
+
+          <article class="tema-item">
+            <h3>Adobe Dreamweaver</h3>
+            <p>
+              Software utilizado para crear y maquetar páginas web con HTML,
+              CSS y JavaScript.
+            </p>
+            <a href="#">Leer contenido</a>
+          </article>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <div>
+      <h3>Wiki Educativa</h3>
+      <p>Proyecto Integrador de Programación en Ambiente Web.</p>
+    </div>
+
+    <div>
+      <p>
+        <a href="index.html">Inicio</a> |
+        <a href="temas.html">Temas</a> |
+        <a href="galeria.html">Galería</a> |
+        <a href="recursos.html">Recursos</a> |
+       <a href="contacto.html">Contacto</a>
+      </p>
+      <p>© 2026 Wiki Educativa</p>
+    </div>
+  </footer>
+
+</body>
+</html>
